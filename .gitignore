@@ -1,0 +1,17 @@
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local packaged app output
+build/
+
+# Generated app icons; scripts/generate-icon.swift recreates these.
+Assets/AppIcon.icns
+Assets/AppIcon.iconset/
+
+# Local editor/user state
+*.xcuserstate
+*.xcuserdata/
+*.swp
